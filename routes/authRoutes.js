@@ -1,0 +1,10 @@
+const express = require('express')
+const router = express.Router()
+const { register, login, getProfile } = require('../controllers/authController')
+
+// Routes will be implemented here
+// router.post('/register', register)
+// router.post('/login', login)
+// router.get('/profile', getProfile)
+
+module.exports = router
